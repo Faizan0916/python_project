@@ -1,0 +1,5 @@
+def fun1(*args, **kwargs):
+    print(args)
+    print(kwargs)
+
+fun1(1, 2, 3, 4, jack=34, haryy= 53, marie=42)
