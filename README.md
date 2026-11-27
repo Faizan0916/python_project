@@ -32,7 +32,7 @@ I started coding with no background before 12th grade. This repo is part of my o
 | 09 | `09_File_Handling_and_OS_operations` | Reading/writing files, `os` and path operations |
 | 10 | `10_External_Module` | Installing and using third-party packages with `pip` |
 | 11 | `11_Using_Ai_as_A_Developer` | Using AI tools to write, debug and learn code faster |
-| 12 | `12_Projects` | Hands-on mini projects that combine everything above |
+| 12 | `12_Projects` | Mini projects: Calculator, KBC quiz game and PDF merger |
 
 > The topic lists are summaries based on the folder names. Adjust them to match exactly what each folder contains.
 
@@ -70,12 +70,20 @@ python 02_Fundamental/<file_name>.py
 
 The `12_Projects` folder holds the practical applications built during the course.
 
-| Project | Description |
-| --- | --- |
-| _Project name_ | _One-line description_ |
-| _Project name_ | _One-line description_ |
+| Project | File | Description |
+| --- | --- | --- |
+| 🧮 Calculator | [`Calculator.py`](12_Projects/Calculator.py) | A command-line calculator that performs basic arithmetic operations |
+| 🎯 KBC Quiz Game | [`KBC.py`](12_Projects/KBC.py) | A "Kaun Banega Crorepati"-style quiz game with questions and prize levels |
+| 📄 PDF Merger | [`MergePdf.py`](12_Projects/MergePdf.py) | Combines multiple PDF files into a single document |
 
-> Fill in your project names here. A short table like this makes the repo much more impressive.
+**PDF Merger demo:** `pdf.1.pdf`, `pdf.2.pdf` and `pdf.3.pdf` are sample inputs, and running the script produces `merged-pdf.pdf`.
+
+```bash
+cd 12_Projects
+python Calculator.py
+python KBC.py
+python MergePdf.py
+```
 
 ## 🎯 Learning Goals
 
@@ -95,9 +103,6 @@ Suggestions and improvements are welcome.
 4. Push: `git push origin feature/your-idea`
 5. Open a Pull Request
 
-## 📄 License
-
-Distributed under the MIT License. See `LICENSE` for details.
 
 ## 👨‍💻 Author
 
